@@ -1,7 +1,6 @@
 # TryHackMe-Writeups
 My personal documentation of the TryHackMe learning path, focusing on SOC operations, threat detection, and defensive security. Join me! 
-**Author:** Daniel Orogun  
-**GitHub:** [Cybersecurity-Home-Lab](https://github.com/OrogunD/Cybersecurity-Home-Lab)  
+**Author:** Daniel Orogun    
 **LinkedIn:** [daniel-orogun](https://linkedin.com/in/daniel-orogun-800798177)  
 **TryHackMe Profile:** [Link to your THM profile]
 
