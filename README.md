@@ -57,20 +57,6 @@ intelligence - core skills for Security Operations Centre analysts.
 
 ---
 
-## 🎯 Goals
-
-**December 2025:**
-- ✅ Complete AOC Prep Track
-- 🔄 Complete all 25 AOC challenges (3/25 done)
-- ⏳ Start SOC Level 1 pathway
-
-**Q1 2026:**
-- Complete SOC Level 1 pathway
-- Begin Cyber Defence pathway
-- Document all learnings for portfolio
-
----
-
 ## 🔗 Related Projects
 
 - [Cybersecurity Home Lab](https://github.com/OrogunD/Cybersecurity-Home-Lab) - 
