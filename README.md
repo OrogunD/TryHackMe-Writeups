@@ -2,7 +2,7 @@
 My personal documentation of the TryHackMe learning path, focusing on SOC operations, threat detection, and defensive security. Join me! 
 **Author:** Daniel Orogun    
 **LinkedIn:** [daniel-orogun](https://linkedin.com/in/daniel-orogun-800798177)  
-**TryHackMe Profile:** [Link to your THM profile]
+**TryHackMe Profile:** [[Link to your THM profile](https://tryhackme.com/p/chvkks)]
 
 ## 🎄 Advent of Cyber 2025
 
